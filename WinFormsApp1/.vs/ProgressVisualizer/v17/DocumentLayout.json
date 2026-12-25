@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u043F\u043F 01\\winformsapp1\\winformsapp1\\visualization\\chartrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:visualization\\chartrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u043F\u043F 01\\winformsapp1\\winformsapp1\\data\\chartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:data\\chartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u043F\u043F 01\\winformsapp1\\winformsapp1\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u043F\u043F 01\\winformsapp1\\winformsapp1\\data\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:data\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\forms\\chartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:forms\\chartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\forms\\datapointform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:forms\\datapointform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|d:\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u043F\u043F 01\\winformsapp1\\winformsapp1\\data\\datapointrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846404B8-D602-5857-6EDF-B9BF02691584}|ProgressVisualizer.csproj|solutionrelative:data\\datapointrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:48:34.081Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChartForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\ChartForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ChartForm.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\ChartForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Forms\\ChartForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:48:23.159Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataPointForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\DataPointForm.cs",
+              "RelativeDocumentMoniker": "Forms\\DataPointForm.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\DataPointForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Forms\\DataPointForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:48:35.797Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBManager.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Data\\DBManager.cs",
+              "RelativeDocumentMoniker": "Data\\DBManager.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Data\\DBManager.cs",
+              "RelativeToolTip": "Data\\DBManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:48:14.411Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChartRenderer.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Visualization\\ChartRenderer.cs",
+              "RelativeDocumentMoniker": "Visualization\\ChartRenderer.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Visualization\\ChartRenderer.cs",
+              "RelativeToolTip": "Visualization\\ChartRenderer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T10:00:27.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs",
+              "RelativeToolTip": "Forms\\MainForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:55:23.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataPointRepository.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Data\\DataPointRepository.cs",
+              "RelativeDocumentMoniker": "Data\\DataPointRepository.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Data\\DataPointRepository.cs",
+              "RelativeToolTip": "Data\\DataPointRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:48:13.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChartRepository.cs",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Data\\ChartRepository.cs",
+              "RelativeDocumentMoniker": "Data\\ChartRepository.cs",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 \u041F\u041F 01\\WinFormsApp1\\WinFormsApp1\\Data\\ChartRepository.cs",
+              "RelativeToolTip": "Data\\ChartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:48:11.978Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
