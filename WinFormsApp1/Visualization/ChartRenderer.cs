@@ -9,10 +9,7 @@ namespace ProgressVisualizer.Visualization
 {
     public class ChartRenderer
     {
-        public void Draw(
-    FormsPlot formsPlot,
-    Chart chart,
-    List<DataPoint> points)
+        public void Draw(FormsPlot formsPlot, Chart chart, List<DataPoint> points)
         {
             formsPlot.Plot.Clear();
 
